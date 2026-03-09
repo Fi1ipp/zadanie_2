@@ -86,7 +86,7 @@ https://templatemo.com/tm-594-nexus-flow
             </h1>
 
             <?php
-            echo "<h1 class='hero-supertitle'>Welcome</h2>"
+            echo "<h1 class='hero-supertitle'> Welcome </h2>"
             ?>
 
             <p class="hero-subtitle">To the most democratic nation in the local supercluster.</p>
