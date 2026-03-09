@@ -240,7 +240,7 @@ https://templatemo.com/tm-594-nexus-flow
                             
                             if (distance < 150) {
                                 const brightness = 1 - (distance / 150);
-                                particle.style.boxShadow = `0 0 ${20 + brightness * 30}px rgba(0, 255, 255, ${0.5 + brightness * 0.5})`;
+                                particle.style.boxShadow = `0 0 ${20 + brightness * 30}px rgba(251, 255, 0, ${0.5 + brightness * 0.5})`;
                                 particle.style.transform = `scale(${1 + brightness * 0.5})`;
                             } else {
                                 particle.style.boxShadow = '';
@@ -262,7 +262,7 @@ https://templatemo.com/tm-594-nexus-flow
                 width: 400px;
                 height: 400px;
                 border-radius: 50%;
-                background: radial-gradient(circle, rgba(0, 255, 255, 0.1) 0%, transparent 70%);
+                background: radial-gradient(circle, rgba(251, 255, 0, 0.1) 0%, transparent 70%);
                 pointer-events: none;
                 z-index: 9999;
                 transform: translate(-50%, -50%);
@@ -312,7 +312,7 @@ https://templatemo.com/tm-594-nexus-flow
             const nav = document.querySelector('nav');
             if (window.scrollY > 100) {
                 nav.style.background = 'rgba(15, 15, 35, 0.95)';
-                nav.style.boxShadow = '0 0 30px rgba(0, 255, 255, 0.2)';
+                nav.style.boxShadow = '0 0 30px rgba(251, 255, 0, 0.2)';
             } else {
                 nav.style.background = 'rgba(15, 15, 35, 0.9)';
                 nav.style.boxShadow = 'none';
@@ -340,7 +340,7 @@ https://templatemo.com/tm-594-nexus-flow
         // Button effects
         document.querySelectorAll('.btn-primary, .btn-secondary').forEach(button => {
             button.addEventListener('mouseenter', function() {
-                this.style.boxShadow = '0 0 30px rgba(0, 255, 255, 0.6)';
+                this.style.boxShadow = '0 0 30px rgba(251, 255, 0, 0.6)';
             });
             
             button.addEventListener('mouseleave', function() {
@@ -393,24 +393,24 @@ https://templatemo.com/tm-594-nexus-flow
         });
 
         // Random cyber text effects
-        const cyberTexts = ['CONNECTING...', 'NEURAL LINK ESTABLISHED', 'QUANTUM SYNC ACTIVE', 'REALITY MATRIX LOADED'];
+        const superTexts = ['Artillery Activated', 'Squids Squashed', 'Automatons Scrapped', 'Terminids Terminated', 'Sanctuary Secured', 'Super Earth Flag Raised', 'FOR LIBERTY!', 'ICBM Launched'];
         
         setInterval(() => {
-            const randomText = cyberTexts[Math.floor(Math.random() * cyberTexts.length)];
+            const randomText = superTexts[Math.floor(Math.random() * superTexts.length)];
             const tempElement = document.createElement('div');
             tempElement.textContent = randomText;
             tempElement.style.cssText = `
                 position: fixed;
                 top: ${Math.random() * 100}vh;
                 left: ${Math.random() * 100}vw;
-                color: var(--primary-cyan);
+                color: var(--super-yellow);
                 font-size: 0.8rem;
                 font-weight: 700;
                 z-index: 1000;
                 opacity: 0.7;
                 pointer-events: none;
                 animation: fadeOut 3s ease-out forwards;
-                text-shadow: 0 0 10px var(--primary-cyan);
+                text-shadow: 0 0 10px var(--super-yellow);
             `;
             document.body.appendChild(tempElement);
             
@@ -440,11 +440,11 @@ https://templatemo.com/tm-594-nexus-flow
             if (name && email && message) {
                 // Simulate form submission
                 this.textContent = 'TRANSMITTING...';
-                this.style.background = 'linear-gradient(135deg, var(--primary-cyan), var(--primary-pink))';
+                this.style.background = 'linear-gradient(135deg, var(--super-yellow), var(--secondary-amber))';
                 
                 setTimeout(() => {
                     this.textContent = 'TRANSMISSION COMPLETE';
-                    this.style.background = 'var(--primary-cyan)';
+                    this.style.background = 'var(--super-yellow)';
                     
                     // Clear form
                     document.getElementById('name').value = '';

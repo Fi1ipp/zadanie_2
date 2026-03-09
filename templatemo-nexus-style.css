@@ -18,7 +18,6 @@ https://templatemo.com/tm-594-nexus-flow
         :root {
             --primary-grey: #e5e7eb;
             --primary-orange: #f97316;
-            --primary-purple: #7c3aed;
             --secondary-amber: #fbbf24;
             --dark-bg: #1a0b2e;
             --darker-bg: #0f051a;
@@ -26,7 +25,7 @@ https://templatemo.com/tm-594-nexus-flow
             --border-color: rgba(229, 231, 235, 0.2);
             --text-primary: #ffffff;
             --text-secondary: #a1a1aa;
-            --primary-cyan: #00ffff;
+            --super-yellow: #fffb00;
             --primary-pink: #ff00ff;
         }
 
@@ -58,10 +57,10 @@ https://templatemo.com/tm-594-nexus-flow
             width: 200%;
             height: 200%;
             background: 
-                radial-gradient(circle at 20% 30%, rgba(0, 255, 255, 0.15) 0%, transparent 50%),
-                radial-gradient(circle at 80% 70%, rgba(255, 0, 255, 0.15) 0%, transparent 50%),
-                radial-gradient(circle at 40% 80%, rgba(124, 58, 237, 0.15) 0%, transparent 50%),
-                radial-gradient(circle at 60% 20%, rgba(249, 115, 22, 0.15) 0%, transparent 50%);
+                radial-gradient(circle at 20% 30%, rgba(0, 0, 0, 0.15) 0%, transparent 50%),
+                radial-gradient(circle at 80% 70%, rgba(25, 0, 95, 0.15) 0%, transparent 50%),
+                radial-gradient(circle at 40% 80%, rgba(255, 255, 255, 0.05) 0%, transparent 50%),
+                radial-gradient(circle at 60% 20%, rgba(0, 0, 0, 0.15) 0%, transparent 50%);
             animation: gradientRotate 30s linear infinite;
             filter: blur(40px);
         }
@@ -88,27 +87,27 @@ https://templatemo.com/tm-594-nexus-flow
             top: -100vh;
             font-family: 'Courier New', monospace;
             font-size: 14px;
-            color: var(--primary-cyan);
-            text-shadow: 0 0 5px var(--primary-cyan);
+            color: var(--super-yellow);
+            text-shadow: 0 0 5px var(--super-yellow);
             animation: matrixFall linear infinite;
             writing-mode: vertical-rl;
             text-orientation: upright;
-            background: linear-gradient(to bottom, transparent 0%, var(--primary-cyan) 50%, transparent 100%);
+            background: linear-gradient(to bottom, transparent 0%, var(--super-yellow) 50%, transparent 100%);
             -webkit-background-clip: text;
             background-clip: text;
             -webkit-text-fill-color: transparent;
         }
 
         .matrix-column:nth-child(3n) {
-            color: var(--primary-pink);
-            text-shadow: 0 0 5px var(--primary-pink);
-            background: linear-gradient(to bottom, transparent 0%, var(--primary-pink) 50%, transparent 100%);
+            color: var(--secondary-amber);
+            text-shadow: 0 0 5px var(--secondary-amber);
+            background: linear-gradient(to bottom, transparent 0%, var(--secondary-amber) 50%, transparent 100%);
         }
 
         .matrix-column:nth-child(5n) {
-            color: var(--primary-purple);
-            text-shadow: 0 0 5px var(--primary-purple);
-            background: linear-gradient(to bottom, transparent 0%, var(--primary-purple) 50%, transparent 100%);
+            color: var(--secondary-amber);
+            text-shadow: 0 0 5px var(--secondary-amber);
+            background: linear-gradient(to bottom, transparent 0%, var(--secondary-amber) 50%, transparent 100%);
         }
 
         @keyframes matrixFall {
@@ -133,8 +132,8 @@ https://templatemo.com/tm-594-nexus-flow
             width: 100%;
             height: 100%;
             background-image: 
-                linear-gradient(rgba(0, 255, 255, 0.05) 1px, transparent 1px),
-                linear-gradient(90deg, rgba(0, 255, 255, 0.05) 1px, transparent 1px);
+                linear-gradient(rgba(251, 255, 0, 0.05) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(251, 255, 0, 0.05) 1px, transparent 1px);
             background-size: 50px 50px;
             animation: gridMove 20s linear infinite;
         }
@@ -146,8 +145,8 @@ https://templatemo.com/tm-594-nexus-flow
             width: 100%;
             height: 100%;
             background-image: 
-                linear-gradient(rgba(255, 0, 255, 0.03) 2px, transparent 2px),
-                linear-gradient(90deg, rgba(255, 0, 255, 0.03) 2px, transparent 2px);
+                linear-gradient(rgba(233, 198, 0, 0.03) 2px, transparent 2px),
+                linear-gradient(90deg, rgba(184, 125, 0, 0.03) 2px, transparent 2px);
             background-size: 100px 100px;
             animation: gridMove 30s linear infinite reverse;
         }
@@ -172,9 +171,9 @@ https://templatemo.com/tm-594-nexus-flow
             position: absolute;
             width: 4px;
             height: 4px;
-            background: var(--primary-cyan);
+            background: var(--super-yellow);
             border-radius: 50%;
-            box-shadow: 0 0 10px var(--primary-cyan);
+            box-shadow: 0 0 10px var(--super-yellow);
             animation: float 20s infinite;
             opacity: 0;
             transition: transform 0.3s ease, box-shadow 0.3s ease;
@@ -217,7 +216,7 @@ https://templatemo.com/tm-594-nexus-flow
         .orb1 {
             width: 300px;
             height: 300px;
-            background: var(--primary-cyan);
+            background: var(--super-yellow);
             top: 10%;
             left: -150px;
             animation-delay: 0s;
@@ -226,19 +225,10 @@ https://templatemo.com/tm-594-nexus-flow
         .orb2 {
             width: 400px;
             height: 400px;
-            background: var(--primary-pink);
+            background: var(--secondary-amber);
             bottom: 10%;
             right: -200px;
             animation-delay: 5s;
-        }
-
-        .orb3 {
-            width: 250px;
-            height: 250px;
-            background: var(--primary-purple);
-            top: 50%;
-            left: 50%;
-            animation-delay: 10s;
         }
 
         @keyframes orbFloat {
@@ -273,7 +263,7 @@ https://templatemo.com/tm-594-nexus-flow
             height: 100%;
             background: linear-gradient(
                 transparent 0%,
-                rgba(0, 255, 255, 0.03) 50%,
+                rgba(251, 255, 0, 0.03) 50%,
                 transparent 100%
             );
             background-size: 100% 4px;
@@ -303,7 +293,7 @@ https://templatemo.com/tm-594-nexus-flow
             pointer-events: none;
             background-image: 
                 repeating-linear-gradient(45deg, transparent, transparent 2px, rgba(255, 255, 255, 0.03) 2px, rgba(255, 255, 255, 0.03) 4px),
-                repeating-linear-gradient(-45deg, transparent, transparent 2px, rgba(0, 255, 255, 0.02) 2px, rgba(0, 255, 255, 0.02) 4px);
+                repeating-linear-gradient(-45deg, transparent, transparent 2px, rgba(251, 255, 0, 0.02) 2px, rgba(251, 255, 0, 0.02) 4px);
         }
 
         @keyframes scanline {
@@ -337,7 +327,7 @@ https://templatemo.com/tm-594-nexus-flow
             display: none;
             background: none;
             border: none;
-            color: var(--primary-cyan);
+            color: var(--super-yellow);
             font-size: 1.5rem;
             cursor: pointer;
             position: relative;
@@ -363,13 +353,13 @@ https://templatemo.com/tm-594-nexus-flow
             position: absolute;
             height: 2px;
             width: 100%;
-            background: var(--primary-cyan);
+            background: var(--super-yellow);
             border-radius: 1px;
             opacity: 1;
             left: 0;
             transform: rotate(0deg);
             transition: all 0.25s ease-in-out;
-            box-shadow: 0 0 5px var(--primary-cyan);
+            box-shadow: 0 0 5px var(--super-yellow);
             transform-origin: center;
         }
 
@@ -455,8 +445,8 @@ https://templatemo.com/tm-594-nexus-flow
         .mobile-menu-logo {
             font-size: 1.5rem;
             font-weight: 700;
-            color: var(--primary-cyan);
-            text-shadow: 0 0 15px var(--primary-cyan);
+            color: var(--secondary-amber);
+            text-shadow: 0 0 15px var(--secondary-amber);
             text-decoration: none;
             display: inline-block;
             transition: all 0.3s ease;
@@ -472,11 +462,11 @@ https://templatemo.com/tm-594-nexus-flow
         .mobile-menu-logo::after {
             content: '_';
             animation: blink 1s infinite;
-            color: var(--primary-cyan);
+            color: var(--secondary-amber);
         }
 
         .mobile-menu-logo:hover {
-            text-shadow: 0 0 25px var(--primary-cyan);
+            text-shadow: 0 0 25px var(--secondary-amber);
             transform: scale(1.05);
         }
 
@@ -488,7 +478,7 @@ https://templatemo.com/tm-594-nexus-flow
         .mobile-menu-close {
             background: none;
             border: none;
-            color: var(--primary-cyan);
+            color: var(--super-yellow);
             font-size: 1.5rem;
             cursor: pointer;
             width: 30px;
@@ -534,10 +524,10 @@ https://templatemo.com/tm-594-nexus-flow
         }
 
         .mobile-menu-nav a:hover {
-            color: var(--primary-cyan);
-            background: rgba(0, 255, 255, 0.05);
+            color: var(--super-yellow);
+            background: rgba(251, 255, 0, 0.05);
             padding-left: 3rem;
-            text-shadow: 0 0 10px var(--primary-cyan);
+            text-shadow: 0 0 10px var(--super-yellow);
         }
 
         .mobile-menu-nav a::before {
@@ -565,9 +555,9 @@ https://templatemo.com/tm-594-nexus-flow
             border-bottom: 1px solid var(--border-color);
         }
 
-        .cyber-button {
+        .super-button {
             display: inline-block;
-            background: linear-gradient(135deg, var(--primary-cyan), var(--primary-purple));
+            background: linear-gradient(135deg, #fffb00, var(--secondary-amber));
             color: var(--darker-bg);
             padding: 1rem 2rem;
             text-decoration: none;
@@ -576,14 +566,14 @@ https://templatemo.com/tm-594-nexus-flow
             letter-spacing: 2px;
             transition: all 0.3s ease;
             clip-path: polygon(15px 0%, 100% 0%, calc(100% - 15px) 100%, 0% 100%);
-            box-shadow: 0 0 20px rgba(0, 255, 255, 0.3);
+            box-shadow: 0 0 20px rgba(255, 251, 0, 0.3);
             width: 100%;
             text-align: center;
         }
 
-        .cyber-button:hover {
+        .super-button:hover {
             transform: translateY(-2px);
-            box-shadow: 0 0 30px rgba(0, 255, 255, 0.5);
+            box-shadow: 0 0 30px rgba(255, 251, 0, 0.5);
         }
 
         /* Animation keyframes for mobile menu */
@@ -663,8 +653,8 @@ https://templatemo.com/tm-594-nexus-flow
         .logo {
             font-size: 1.8rem;
             font-weight: 700;
-            color: var(--primary-cyan);
-            text-shadow: 0 0 20px var(--primary-cyan);
+            color: var(--secondary-amber);
+            text-shadow: 0 0 20px var(--secondary-amber);
             position: relative;
             cursor: pointer;
             text-decoration: none;
@@ -673,7 +663,7 @@ https://templatemo.com/tm-594-nexus-flow
         }
 
         .logo:hover {
-            text-shadow: 0 0 30px var(--primary-cyan);
+            text-shadow: 0 0 30px var(--secondary-amber);
             transform: scale(1.05);
         }
 
@@ -692,7 +682,7 @@ https://templatemo.com/tm-594-nexus-flow
         .logo::after {
             content: '_';
             animation: blink 1s infinite;
-            color: var(--primary-cyan);
+            color: var(--super-yellow);
         }
 
         @keyframes blink {
@@ -719,8 +709,8 @@ https://templatemo.com/tm-594-nexus-flow
         }
 
         .nav-links a:hover {
-            color: var(--primary-cyan);
-            text-shadow: 0 0 10px var(--primary-cyan);
+            color: var(--secondary-amber);
+            text-shadow: 0 0 10px var(--secondary-amber);
         }
 
         .nav-links a::before {
@@ -730,9 +720,9 @@ https://templatemo.com/tm-594-nexus-flow
             left: 0;
             width: 0;
             height: 2px;
-            background: linear-gradient(90deg, var(--primary-cyan), var(--primary-purple));
+            background: linear-gradient(90deg, var(--secondary-amber), #fffb00);
             transition: width 0.3s ease;
-            box-shadow: 0 0 10px var(--primary-cyan);
+            box-shadow: 0 0 10px var(--super-yellow);
         }
 
         .nav-links a:hover::before {
@@ -767,49 +757,49 @@ https://templatemo.com/tm-594-nexus-flow
         }
 
         .hero-nexus {
-            background: linear-gradient(135deg, var(--primary-cyan), #00ccff);
-            background: -webkit-linear-gradient(135deg, var(--primary-cyan), #00ccff);
+            background: linear-gradient(135deg, #fffb00, var(--secondary-amber));
+            background: -webkit-linear-gradient(135deg, #fffb00, var(--secondary-amber));
             -webkit-background-clip: text;
             background-clip: text;
             -webkit-text-fill-color: transparent;
             display: inline-block;
             transition: all 0.3s ease;
-            animation: cyanPulse 3s ease-in-out infinite;
+            animation: SuperYellow 3s ease-in-out infinite;
             position: relative;
         }
 
         .hero-flow {
-            background: linear-gradient(135deg, var(--primary-purple), var(--primary-pink));
-            background: -webkit-linear-gradient(135deg, var(--primary-purple), var(--primary-pink));
+            background: linear-gradient(135deg, #fffb00, var(--secondary-amber));
+            background: -webkit-linear-gradient(135deg, #fffb00, var(--secondary-amber));
             -webkit-background-clip: text;
             background-clip: text;
             -webkit-text-fill-color: transparent;
             margin-left: 0.1em;
             display: inline-block;
             transition: all 0.3s ease;
-            animation: purplePulse 3s ease-in-out infinite;
+            animation: EarthBlue 3s ease-in-out infinite;
             animation-delay: 1.5s;
             position: relative;
         }
 
-        @keyframes cyanPulse {
+        @keyframes SuperYellow {
             0%, 100% { 
-                filter: brightness(1) drop-shadow(0 0 15px rgba(0, 255, 255, 0.6));
+                filter: brightness(1) drop-shadow(0 0 15px var(--secondary-amber));
                 transform: translateY(0) scale(1);
             }
             50% { 
-                filter: brightness(1.1) drop-shadow(0 0 25px rgba(0, 255, 255, 0.8));
+                filter: brightness(1.1) drop-shadow(0 0 25px rgba(255, 251, 0, 0.9));
                 transform: translateY(-2px) scale(1.01);
             }
         }
 
-        @keyframes purplePulse {
+        @keyframes EarthBlue {
             0%, 100% { 
-                filter: brightness(1) drop-shadow(0 0 15px rgba(255, 0, 255, 0.6));
+                filter: brightness(1) drop-shadow(0 0 15px var(--secondary-amber));
                 transform: translateY(0) scale(1);
             }
             50% { 
-                filter: brightness(1.1) drop-shadow(0 0 25px rgba(255, 0, 255, 0.8));
+                filter: brightness(1.1) drop-shadow(0 0 25px rgba(255, 251, 0, 0.9));
                 transform: translateY(-2px) scale(1.01);
             }
         }
@@ -817,12 +807,12 @@ https://templatemo.com/tm-594-nexus-flow
         /* Clean hover effect */
         .hero-title:hover .hero-nexus {
             transform: translateX(-3px) scale(1.02);
-            filter: brightness(1.2) drop-shadow(0 0 30px rgba(0, 255, 255, 0.9));
+            filter: brightness(1.2) drop-shadow(0 0 30px rgba(255, 251, 0, 0.9));
         }
 
         .hero-title:hover .hero-flow {
             transform: translateX(3px) scale(1.02);
-            filter: brightness(1.2) drop-shadow(0 0 30px rgba(255, 0, 255, 0.9));
+            filter: brightness(1.2) drop-shadow(0 0 30px rgba(255, 251, 0, 0.9));
         }
 
         /* Subtle background glow for each word */
@@ -834,7 +824,7 @@ https://templatemo.com/tm-594-nexus-flow
             transform: translate(-50%, -50%);
             width: 200%;
             height: 200%;
-            background: radial-gradient(circle, rgba(0, 255, 255, 0.08) 0%, transparent 60%);
+            background: radial-gradient(circle, rgba(255, 251, 0, 0.09) 0%, transparent 60%);
             filter: blur(50px);
             z-index: -1;
             animation: glowPulse 4s ease-in-out infinite;
@@ -849,7 +839,7 @@ https://templatemo.com/tm-594-nexus-flow
             transform: translate(-50%, -50%);
             width: 200%;
             height: 200%;
-            background: radial-gradient(circle, rgba(255, 0, 255, 0.08) 0%, transparent 60%);
+            background: radial-gradient(circle, rgba(255, 251, 0, 0.09) 0%, transparent 60%);
             filter: blur(50px);
             z-index: -1;
             animation: glowPulse 4s ease-in-out infinite;
@@ -881,11 +871,11 @@ https://templatemo.com/tm-594-nexus-flow
         }
 
         .hero-nexus::after {
-            background: linear-gradient(90deg, var(--primary-cyan), transparent);
+            background: linear-gradient(90deg, var(--secondary-amber), transparent);
         }
 
         .hero-flow::after {
-            background: linear-gradient(90deg, transparent, var(--primary-pink));
+            background: linear-gradient(90deg, transparent, var(--secondary-amber));
             left: auto;
             right: 0;
         }
@@ -924,6 +914,19 @@ https://templatemo.com/tm-594-nexus-flow
             -webkit-text-fill-color: transparent;
         }
 
+        .hero-supertitle {
+            color: var(--text-secondary);
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+            font-weight: 300;
+            opacity: 0.9;
+            background: linear-gradient(135deg, var(--text-secondary), var(--primary-grey));
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
         .hero-buttons {
             display: flex;
             gap: 2rem;
@@ -932,7 +935,7 @@ https://templatemo.com/tm-594-nexus-flow
         }
 
         .btn-primary {
-            background: linear-gradient(135deg, var(--primary-cyan), var(--primary-purple));
+            background: linear-gradient(135deg, #fffb00, var(--secondary-amber));
             color: var(--darker-bg);
             padding: 1.2rem 3rem;
             border: none;
@@ -948,14 +951,14 @@ https://templatemo.com/tm-594-nexus-flow
 
         .btn-primary:hover {
             transform: translateY(-3px);
-            box-shadow: 0 15px 40px rgba(0, 255, 255, 0.4);
+            box-shadow: 0 15px 40px rgba(251, 255, 0, 0.4);
         }
 
         .btn-secondary {
             background: transparent;
-            color: var(--primary-cyan);
+            color: #fffb00;
             padding: 1.2rem 3rem;
-            border: 2px solid var(--primary-cyan);
+            border: 2px solid #fffb00;
             text-decoration: none;
             font-weight: 700;
             text-transform: uppercase;
@@ -967,9 +970,9 @@ https://templatemo.com/tm-594-nexus-flow
         }
 
         .btn-secondary:hover {
-            background: var(--primary-cyan);
+            background: #fffb00;
             color: var(--darker-bg);
-            box-shadow: 0 0 30px var(--primary-cyan);
+            box-shadow: 0 0 30px #fffb00;
         }
 
         /* Features Section */
@@ -991,12 +994,12 @@ https://templatemo.com/tm-594-nexus-flow
         .section-title {
             font-size: 3rem;
             font-weight: 800;
-            color: var(--primary-cyan);
+            color: #fffb00;
             text-transform: uppercase;
             letter-spacing: 2px;
             margin-bottom: 1rem;
             position: relative;
-            text-shadow: 0 0 20px rgba(0, 255, 255, 0.5);
+            text-shadow: 0 0 20px rgba(251, 255, 0, 0.5);
         }
 
         .section-title::after {
@@ -1007,8 +1010,8 @@ https://templatemo.com/tm-594-nexus-flow
             transform: translateX(-50%);
             width: 100px;
             height: 3px;
-            background: linear-gradient(90deg, var(--primary-cyan), var(--primary-purple));
-            box-shadow: 0 0 20px var(--primary-cyan);
+            background: linear-gradient(90deg, #fffb00, var(--secondary-amber));
+            box-shadow: 0 0 20px var(--super-yellow);
         }
 
         .section-subtitle {
@@ -1041,7 +1044,7 @@ https://templatemo.com/tm-594-nexus-flow
             left: 0;
             right: 0;
             bottom: 0;
-            background: linear-gradient(135deg, var(--primary-cyan), var(--primary-pink));
+            background: linear-gradient(90deg, #fffb00, var(--secondary-amber));
             opacity: 0;
             transition: opacity 0.3s ease;
             z-index: -1;
@@ -1049,7 +1052,7 @@ https://templatemo.com/tm-594-nexus-flow
 
         .feature-card:hover {
             transform: translateY(-10px);
-            box-shadow: 0 20px 50px rgba(0, 255, 255, 0.2);
+            box-shadow: 0 20px 50px rgba(251, 255, 0, 0.2);
         }
 
         .feature-card:hover::before {
@@ -1059,20 +1062,20 @@ https://templatemo.com/tm-594-nexus-flow
         .feature-icon {
             width: 80px;
             height: 80px;
-            background: linear-gradient(135deg, var(--primary-cyan), var(--primary-purple));
+            background: linear-gradient(90deg, #fffb00, var(--secondary-amber));
             display: flex;
             align-items: center;
             justify-content: center;
             margin-bottom: 2rem;
             font-size: 2rem;
             clip-path: polygon(15px 0%, 100% 0%, 100% calc(100% - 15px), calc(100% - 15px) 100%, 0% 100%, 0% 15px);
-            box-shadow: 0 0 30px rgba(0, 255, 255, 0.5);
+            box-shadow: 0 0 30px rgba(251, 255, 0, 0.5);
         }
 
         .feature-card h3 {
             font-size: 1.5rem;
             font-weight: 700;
-            color: var(--primary-cyan);
+            color: #fffb00;
             margin-bottom: 1rem;
             text-transform: uppercase;
             letter-spacing: 1px;
@@ -1086,7 +1089,7 @@ https://templatemo.com/tm-594-nexus-flow
         /* Stats Section */
         .stats {
             padding: 80px 2rem;
-            background: rgba(0, 255, 255, 0.02);
+            background: rgba(251, 255, 0, 0.02);
             border-top: 1px solid var(--border-color);
             border-bottom: 1px solid var(--border-color);
         }
@@ -1110,13 +1113,13 @@ https://templatemo.com/tm-594-nexus-flow
         .stat-number {
             font-size: 4rem;
             font-weight: 900;
-            background: linear-gradient(135deg, var(--primary-cyan), var(--primary-purple));
+            background: linear-gradient(90deg, #fffb00, var(--secondary-amber));
             -webkit-background-clip: text;
             background-clip: text;
             -webkit-text-fill-color: transparent;
             display: block;
             margin-bottom: 0.5rem;
-            filter: drop-shadow(0 0 20px rgba(0, 255, 255, 0.3));
+            filter: drop-shadow(0 0 20px rgba(251, 255, 0, 0.3));
         }
 
         .stat-label {
@@ -1155,10 +1158,10 @@ https://templatemo.com/tm-594-nexus-flow
         }
 
         .pricing-card.featured {
-            border-color: var(--primary-cyan);
-            background: rgba(0, 255, 255, 0.05);
+            border-color: #fffb00;
+            background: rgba(251, 255, 0, 0.05);
             transform: scale(1.05);
-            box-shadow: 0 0 50px rgba(0, 255, 255, 0.3);
+            box-shadow: 0 0 50px rgba(251, 255, 0, 0.3);
         }
 
         .pricing-card.featured::before {
@@ -1167,7 +1170,7 @@ https://templatemo.com/tm-594-nexus-flow
             top: -15px;
             left: 50%;
             transform: translateX(-50%);
-            background: linear-gradient(135deg, var(--primary-cyan), var(--primary-pink));
+            background: linear-gradient(90deg, #fffb00, var(--secondary-amber));
             color: var(--darker-bg);
             padding: 0.5rem 2rem;
             font-size: 0.8rem;
@@ -1178,7 +1181,7 @@ https://templatemo.com/tm-594-nexus-flow
 
         .pricing-card:hover {
             transform: translateY(-10px);
-            box-shadow: 0 20px 50px rgba(0, 255, 255, 0.2);
+            box-shadow: 0 20px 50px rgba(251, 255, 0, 0.2);
         }
 
         .pricing-card.featured:hover {
@@ -1188,11 +1191,11 @@ https://templatemo.com/tm-594-nexus-flow
         .plan-name {
             font-size: 1.5rem;
             font-weight: 700;
-            color: var(--primary-cyan);
+            color: var(--super-yellow);
             text-transform: uppercase;
             letter-spacing: 2px;
             margin-bottom: 2rem;
-            text-shadow: 0 0 15px rgba(0, 255, 255, 0.5);
+            text-shadow: 0 0 15px rgba(251, 255, 0, 0.5);
         }
 
         .plan-price {
@@ -1200,7 +1203,7 @@ https://templatemo.com/tm-594-nexus-flow
             font-weight: 900;
             color: var(--text-primary);
             margin-bottom: 0.5rem;
-            text-shadow: 0 0 20px var(--primary-cyan);
+            text-shadow: 0 0 20px #fffb00;
         }
 
         .plan-period {
@@ -1221,21 +1224,21 @@ https://templatemo.com/tm-594-nexus-flow
             color: var(--text-secondary);
             position: relative;
             padding-left: 2rem;
-            border-bottom: 1px solid rgba(0, 255, 255, 0.1);
+            border-bottom: 1px solid rgba(251, 255, 0, 0.1);
         }
 
         .plan-features li::before {
             content: '▶';
             position: absolute;
             left: 0;
-            color: var(--primary-cyan);
+            color: var(--secondary-amber);
             font-size: 0.8rem;
         }
 
         /* Contact Section */
         .contact {
             padding: 120px 2rem;
-            background: rgba(0, 255, 255, 0.02);
+            background: rgba(251, 255, 0, 0.02);
             border-top: 1px solid var(--border-color);
         }
 
@@ -1256,7 +1259,7 @@ https://templatemo.com/tm-594-nexus-flow
             padding: 3rem;
             backdrop-filter: blur(10px);
             clip-path: polygon(30px 0%, 100% 0%, 100% calc(100% - 30px), calc(100% - 30px) 100%, 0% 100%, 0% 30px);
-            box-shadow: 0 0 30px rgba(0, 255, 255, 0.1);
+            box-shadow: 0 0 30px rgba(251, 255, 0, 0.1);
         }
 
         .form-group {
@@ -1265,20 +1268,20 @@ https://templatemo.com/tm-594-nexus-flow
 
         .form-group label {
             display: block;
-            color: var(--primary-cyan);
+            color: #fffb00;
             font-weight: 600;
             text-transform: uppercase;
             letter-spacing: 1px;
             font-size: 0.9rem;
             margin-bottom: 0.8rem;
-            text-shadow: 0 0 10px var(--primary-cyan);
+            text-shadow: 0 0 10px var(--secondary-amber);
         }
 
         .form-group input,
         .form-group textarea {
             width: 100%;
             padding: 1rem 1.5rem;
-            background: rgba(0, 255, 255, 0.05);
+            background: rgba(251, 255, 0, 0.05);
             border: 1px solid var(--border-color);
             color: var(--text-primary);
             font-family: inherit;
@@ -1296,9 +1299,9 @@ https://templatemo.com/tm-594-nexus-flow
         .form-group input:focus,
         .form-group textarea:focus {
             outline: none;
-            border-color: var(--primary-cyan);
-            background: rgba(0, 255, 255, 0.08);
-            box-shadow: 0 0 20px rgba(0, 255, 255, 0.3);
+            border-color: #fffb00;
+            background: rgba(251, 255, 0, 0.08);
+            box-shadow: 0 0 20px rgba(251, 255, 0, 0.3);
         }
 
         .form-group textarea {
@@ -1356,8 +1359,8 @@ https://templatemo.com/tm-594-nexus-flow
         }
 
         .footer-links a:hover {
-            color: var(--primary-cyan);
-            text-shadow: 0 0 10px var(--primary-cyan);
+            color: #fffb00;
+            text-shadow: 0 0 10px #fffb00;
             transform: translateY(-2px);
         }
 
@@ -1369,9 +1372,9 @@ https://templatemo.com/tm-594-nexus-flow
             transform: translateX(-50%);
             width: 0;
             height: 1px;
-            background: var(--primary-cyan);
+            background: #fffb00;
             transition: width 0.3s ease;
-            box-shadow: 0 0 5px var(--primary-cyan);
+            box-shadow: 0 0 5px #fffb00;
         }
 
         .footer-links a:hover::after {
@@ -1379,7 +1382,7 @@ https://templatemo.com/tm-594-nexus-flow
         }
 
         .footer-separator {
-            color: var(--primary-cyan);
+            color: #fffb00;
             opacity: 0.5;
             font-size: 0.8rem;
             margin: 0 0.2rem;
@@ -1401,15 +1404,15 @@ https://templatemo.com/tm-594-nexus-flow
         }
 
         .footer-credit a {
-            color: var(--primary-cyan);
+            color: #fffb00;
             text-decoration: none;
             transition: all 0.3s ease;
             font-weight: 600;
         }
 
         .footer-credit a:hover {
-            color: var(--primary-pink);
-            text-shadow: 0 0 10px var(--primary-pink);
+            color: var(--secondary-amber);
+            text-shadow: 0 0 10px var(--secondary-amber);
             text-decoration: underline;
         }
 
@@ -1423,7 +1426,7 @@ https://templatemo.com/tm-594-nexus-flow
                 display: none;
             }
             
-            .nav-bottom .cyber-button {
+            .nav-bottom .super-button {
                 display: none;
             }
             
@@ -1545,13 +1548,13 @@ https://templatemo.com/tm-594-nexus-flow
         .data-stream {
             position: absolute;
             height: 1px;
-            background: linear-gradient(90deg, transparent, var(--primary-cyan), transparent);
+            background: linear-gradient(90deg, transparent, #fffb00, transparent);
             opacity: 0;
             animation: dataFlow 3s ease-in-out infinite;
         }
 
         .data-stream:nth-child(odd) {
-            background: linear-gradient(90deg, transparent, var(--primary-pink), transparent);
+            background: linear-gradient(90deg, transparent, var(--secondary-amber), transparent);
             animation-duration: 4s;
         }
 
@@ -1629,10 +1632,10 @@ https://templatemo.com/tm-594-nexus-flow
         }
 
         ::-webkit-scrollbar-thumb {
-            background: linear-gradient(var(--primary-cyan), var(--primary-pink));
+            background: linear-gradient(#fffb00, var(--secondary-amber));
             border-radius: 4px;
         }
 
         ::-webkit-scrollbar-thumb:hover {
-            background: linear-gradient(var(--primary-pink), var(--primary-cyan));
+            background: linear-gradient(var(--secondary-amber), #fffb00);
         }

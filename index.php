@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NexusFlow - The Future of Team Collaboration</title>
+    <title>SuperEarth - The Future of Humanity</title>
     <link href="templatemo-nexus-style.css" rel="stylesheet">
 <!--
 
@@ -26,7 +26,6 @@ https://templatemo.com/tm-594-nexus-flow
     
     <div class="orb orb1"></div>
     <div class="orb orb2"></div>
-    <div class="orb orb3"></div>
     
     <div class="grid-overlay">
         <div class="grid-lines"></div>
@@ -39,15 +38,15 @@ https://templatemo.com/tm-594-nexus-flow
     <!-- Navigation -->
     <nav>
         <div class="nav-container">
-            <a href="#top" class="logo">NexusFlow</a>
+            <a href="#top" class="logo">SuperEarth</a>
             <ul class="nav-links">
                 <li><a href="#features">Features</a></li>
-                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#pricing">Donation</a></li>
                 <li><a href="#stats">Stats</a></li>
-                <li><a href="#contact">Contact</a></li>
+                <li><a href="#contact">Enlist</a></li>
             </ul>
             <div class="nav-bottom">
-                <a href="#" class="cyber-button">Access Terminal</a>
+                <a href="#" class="super-button">Access Terminal</a>
             </div>
             <button class="mobile-menu-button" id="mobileMenuBtn">
                 <div class="hamburger">
@@ -63,18 +62,18 @@ https://templatemo.com/tm-594-nexus-flow
     <div class="mobile-menu-overlay" id="mobileMenuOverlay"></div>
     <div class="mobile-menu" id="mobileMenu">
         <div class="mobile-menu-header">
-            <a href="#top" class="mobile-menu-logo">NexusFlow</a>
+            <a href="#top" class="mobile-menu-logo">SuperEarth</a>
             <button class="mobile-menu-close" id="mobileMenuClose">✕</button>
         </div>
         <div class="mobile-menu-cta">
-            <a href="#" class="cyber-button">Access Terminal</a>
+            <a href="#" class="super-button">Access Terminal</a>
         </div>
         <nav class="mobile-menu-nav">
             <ul>
                 <li><a href="#features">Features</a></li>
-                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#pricing">Donation</a></li>
                 <li><a href="#stats">Stats</a></li>
-                <li><a href="#contact">Contact</a></li>
+                <li><a href="#contact">Enlist</a></li>
             </ul>
         </nav>
     </div>
@@ -83,9 +82,12 @@ https://templatemo.com/tm-594-nexus-flow
     <section class="hero">
         <div class="hero-container">
             <h1 class="hero-title">
-                <span class="hero-nexus">NEXUS</span><span class="hero-flow">FLOW</span>
+                <span class="hero-nexus">Super</span><span class="hero-flow">Earth</span>
             </h1>
-            <p class="hero-subtitle">The quantum leap in team collaboration. Connect minds, sync realities, achieve impossible.</p>
+
+
+
+            <p class="hero-subtitle">To the most democratic nation in the local supercluster.</p>
             <div class="hero-buttons">
                 <a href="#" class="btn-primary">Initialize System</a>
                 <a href="#" class="btn-secondary">View Documentation</a>
@@ -98,20 +100,20 @@ https://templatemo.com/tm-594-nexus-flow
         <div class="stats-container">
             <div class="stats-grid">
                 <div class="stat-item">
-                    <span class="stat-number">50K+</span>
-                    <span class="stat-label">Active Users</span>
+                    <span class="stat-number">60K+</span>
+                    <span class="stat-label">Helldivers Active</span>
                 </div>
                 <div class="stat-item">
-                    <span class="stat-number">99.9%</span>
-                    <span class="stat-label">Uptime</span>
+                    <span class="stat-number">94%</span>
+                    <span class="stat-label">Major Order Completion</span>
                 </div>
                 <div class="stat-item">
-                    <span class="stat-number">500M+</span>
-                    <span class="stat-label">Tasks Processed</span>
+                    <span class="stat-number">1B+</span>
+                    <span class="stat-label">Tasks Completed</span>
                 </div>
                 <div class="stat-item">
-                    <span class="stat-number">180+</span>
-                    <span class="stat-label">Countries</span>
+                    <span class="stat-number">160+</span>
+                    <span class="stat-label">Planets Secured</span>
                 </div>
             </div>
         </div>
@@ -134,14 +136,14 @@ https://templatemo.com/tm-594-nexus-flow
                 
                 <div class="feature-card">
                     <div class="feature-icon">🔮</div>
-                    <h3>Neural Networks</h3>
-                    <p>AI-powered decision making that learns from your team's patterns and optimizes collaboration in real-time.</p>
+                    <h3>Super Networks</h3>
+                    <p>Connection to the most advanced galactic networks with near light speed.</p>
                 </div>
                 
                 <div class="feature-card">
                     <div class="feature-icon">🌐</div>
                     <h3>Holographic Interface</h3>
-                    <p>Immersive 3D workspace that transcends traditional boundaries, bringing remote teams into a shared reality.</p>
+                    <p>Immersive 3D map that transcends traditional boundaries, bringing remote divers into a shared battlefield.</p>
                 </div>
                 
                 <div class="feature-card">
@@ -152,14 +154,14 @@ https://templatemo.com/tm-594-nexus-flow
                 
                 <div class="feature-card">
                     <div class="feature-icon">🚀</div>
-                    <h3>Hyperdrive Sync</h3>
-                    <p>Instantaneous synchronization across all devices and platforms with zero latency, no matter the distance.</p>
+                    <h3>Hypersonic Pods</h3>
+                    <p>Instantaneous deployment of Hellpods to aid the Helldivers.</p>
                 </div>
                 
                 <div class="feature-card">
                     <div class="feature-icon">🎯</div>
-                    <h3>Mind Reading Analytics</h3>
-                    <p>Predictive analytics so advanced, it anticipates your team's needs before they even know what they need.</p>
+                    <h3>Enemy Reading Analytics</h3>
+                    <p>Predictive analytics so advanced, it anticipates the enemies next moves before they even know about them.</p>
                 </div>
             </div>
         </div>
@@ -169,51 +171,50 @@ https://templatemo.com/tm-594-nexus-flow
     <section class="pricing fade-up" id="pricing">
         <div class="pricing-container">
             <div class="section-header">
-                <h2 class="section-title">Access Levels</h2>
-                <p class="section-subtitle">Choose your gateway to the future of collaboration</p>
+                <h2 class="section-title">Donation</h2>
+                <p class="section-subtitle">Choose your gateway to the future of Super Earth</p>
             </div>
             
             <div class="pricing-grid">
                 <div class="pricing-card">
-                    <div class="plan-name">Initiate</div>
-                    <div class="plan-price">$49</div>
-                    <div class="plan-period">per neural link</div>
+                    <div class="plan-name">Munitions</div>
+                    <div class="plan-price">$¢49</div>
+                    <div class="plan-period">Per Donation</div>
                     <ul class="plan-features">
-                        <li>Basic quantum processing</li>
-                        <li>5 holographic workspaces</li>
-                        <li>Standard encryption</li>
-                        <li>Community support matrix</li>
-                        <li>Reality sync enabled</li>
+                        <li>8x Stim Syringes</li>
+                        <li>8x Grenades</li>
+                        <li>Standard Issue SEAF Ammunition</li>
+                        <li>Helldiver Issue Special Ammunition</li>
                     </ul>
                     <a href="#" class="btn-secondary">Enter System</a>
                 </div>
                 
                 <div class="pricing-card featured">
-                    <div class="plan-name">Nexus</div>
-                    <div class="plan-price">$149</div>
-                    <div class="plan-period">per neural link</div>
+                    <div class="plan-name">Hellpod</div>
+                    <div class="plan-price">$¢149</div>
+                    <div class="plan-period">Per Donation one of</div>
                     <ul class="plan-features">
-                        <li>Advanced quantum algorithms</li>
-                        <li>Unlimited holo-workspaces</li>
-                        <li>Quantum encryption fortress</li>
-                        <li>Priority neural support</li>
-                        <li>Mind-reading analytics</li>
-                        <li>Hyperdrive sync protocol</li>
+                        <li>Stocked Hellpod for Helldivers</li>
+                        <li>Munitions Hellpod <br>(Munition covered)</li>
+                        <li>Support Hellpod</li>
+                        <li>Super Earth Flag Hellpod</li>
+                        <li>Geological Survey Drill Hellpod</li>
+                        <li>Extraction Signal Hellpod</li>
                     </ul>
                     <a href="#" class="btn-primary">Jack In</a>
                 </div>
                 
                 <div class="pricing-card">
-                    <div class="plan-name">Transcend</div>
-                    <div class="plan-price">$399</div>
-                    <div class="plan-period">per neural link</div>
+                    <div class="plan-name">Research & Development</div>
+                    <div class="plan-price">$¢399</div>
+                    <div class="plan-period">Per Donation</div>
                     <ul class="plan-features">
-                        <li>Infinite processing power</li>
-                        <li>Custom reality matrices</li>
-                        <li>Temporal encryption layers</li>
-                        <li>Direct neural interface</li>
-                        <li>Predictive consciousness</li>
-                        <li>Quantum entanglement sync</li>
+                        <li>Research of Alien Technology</li>
+                        <li>Research for Helldiver Weaponry</li>
+                        <li>Research of Samples</li>
+                        <li>Research of Support Technology</li>
+                        <li>Research of Dark Matter</li>
+                        <li>Prototypes for Testing</li>
                     </ul>
                     <a href="#" class="btn-secondary">Ascend</a>
                 </div>
@@ -225,28 +226,28 @@ https://templatemo.com/tm-594-nexus-flow
     <section class="contact fade-up" id="contact">
         <div class="contact-container">
             <div class="section-header">
-                <h2 class="section-title">Initialize Contact</h2>
-                <p class="section-subtitle">Send a transmission through the neural network</p>
+                <h2 class="section-title">Enlist to be a Helldiver</h2>
+                <p class="section-subtitle">Send us your contact information to get evaluated.</p>
             </div>
             
             <div class="contact-form-wrapper">
                 <div class="contact-form">
                     <div class="form-group">
-                        <label for="name">Neural ID</label>
-                        <input type="text" id="name" name="name" placeholder="Enter your designation" required>
+                        <label for="name">Super ID</label>
+                        <input type="text" id="name" name="name" placeholder="Enter ID Number" required>
                     </div>
                     
                     <div class="form-group">
-                        <label for="email">Quantum Address</label>
-                        <input type="email" id="email" name="email" placeholder="your.id@nexusflow.com" required>
+                        <label for="email">Super Address</label>
+                        <input type="email" id="email" name="email" placeholder="your.id@supermail.com" required>
                     </div>
                     
                     <div class="form-group">
-                        <label for="message">Transmission</label>
-                        <textarea id="message" name="message" rows="5" placeholder="Compose your message to the network..." required></textarea>
+                        <label for="message">Super Information</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Send your information to super earth..." required></textarea>
                     </div>
                     
-                    <button type="submit" class="btn-primary btn-submit">Transmit Message</button>
+                    <button type="submit" class="btn-primary btn-submit">Enlist</button>
                 </div>
             </div>
         </div>
